@@ -1,0 +1,11 @@
+[project]
+name = "ecwms"
+version = "1.0.0"
+description = "Electronics Components Warehouse Management System - Flask + SQLite + Code 128 barcode scanning (USB and camera/pyzbar)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
